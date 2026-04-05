@@ -1,147 +1,342 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Finance Management Dashboard</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinFlow - Personal Finance</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body>
-    <div class="dashboard-container">
-        <!-- Sidebar -->
-        <aside class="sidebar">
-            <div class="logo">
-                <h2>FinDash</h2>
-            </div>
-            <nav class="nav-menu">
-                <a href="#" class="nav-item active">Dashboard</a>
-                <a href="#" class="nav-item">Transactions</a>
-                <a href="#" class="nav-item">Invoices</a>
-                <a href="#" class="nav-item">My Wallets</a>
-                <a href="#" class="nav-item">Settings</a>
-            </nav>
-            <div class="upgrade-card">
-                <p>Ensure your money is safe!</p>
-                <button class="btn-upgrade">Upgrade Now</button>
-            </div>
-        </aside>
+  <div id="app-container">
 
-        <!-- Main Content -->
-        <main class="main-content">
-            <!-- Header -->
-            <header class="header">
-                <div class="greeting">
-                    <h1>Welcome back, Alex! 👋</h1>
-                    <p>Here's your financial overview for today.</p>
-                </div>
-                <div class="user-actions">
-                    <input type="text" placeholder="Search..." class="search-bar">
-                    <button class="btn-icon">🔔</button>
-                    <div class="profile-pic">A</div>
-                </div>
-            </header>
-
-            <!-- Overview Cards -->
-            <section class="overview-cards">
-                <div class="card">
-                    <div class="card-title">Total Balance</div>
-                    <div class="card-value">$45,231.89</div>
-                    <div class="card-change positive">+20.1% from last month</div>
-                </div>
-                <div class="card">
-                    <div class="card-title">Total Income</div>
-                    <div class="card-value">$12,056.00</div>
-                    <div class="card-change positive">+4.2% from last month</div>
-                </div>
-                <div class="card">
-                    <div class="card-title">Total Expenses</div>
-                    <div class="card-value">$3,425.50</div>
-                    <div class="card-change negative">-1.5% from last month</div>
-                </div>
-                <div class="card">
-                    <div class="card-title">Total Savings</div>
-                    <div class="card-value">$8,630.50</div>
-                    <div class="card-change positive">+12.5% from last month</div>
-                </div>
-            </section>
-
-            <div class="content-grid">
-                <!-- Recent Transactions -->
-                <section class="transactions-section">
-                    <div class="section-header">
-                        <h2>Recent Transactions</h2>
-                        <a href="#" class="view-all">View All</a>
-                    </div>
-                    <div class="transaction-list">
-                        <div class="transaction-item">
-                            <div class="tx-info">
-                                <div class="tx-icon">🛒</div>
-                                <div>
-                                    <div class="tx-name">Grocery Store</div>
-                                    <div class="tx-date">Today, 2:45 PM</div>
-                                </div>
-                            </div>
-                            <div class="tx-amount negative">-$85.00</div>
-                        </div>
-                        <div class="transaction-item">
-                            <div class="tx-info">
-                                <div class="tx-icon">💻</div>
-                                <div>
-                                    <div class="tx-name">Freelance Setup</div>
-                                    <div class="tx-date">Yesterday, 10:20 AM</div>
-                                </div>
-                            </div>
-                            <div class="tx-amount positive">+$1,500.00</div>
-                        </div>
-                        <div class="transaction-item">
-                            <div class="tx-info">
-                                <div class="tx-icon">☕</div>
-                                <div>
-                                    <div class="tx-name">Coffee Shop</div>
-                                    <div class="tx-date">Mar 22, 9:15 AM</div>
-                                </div>
-                            </div>
-                            <div class="tx-amount negative">-$4.50</div>
-                        </div>
-                        <div class="transaction-item">
-                            <div class="tx-info">
-                                <div class="tx-icon">🏠</div>
-                                <div>
-                                    <div class="tx-name">Rent Payment</div>
-                                    <div class="tx-date">Mar 20, 1:00 PM</div>
-                                </div>
-                            </div>
-                            <div class="tx-amount negative">-$1,200.00</div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Quick Transfer / Cards Container -->
-                <section class="side-panel">
-                    <div class="my-cards-section">
-                        <h2>My Cards</h2>
-                        <div class="credit-card">
-                            <div class="card-top">
-                                <span>Visa</span>
-                                <span>$45,231</span>
-                            </div>
-                            <div class="card-number">**** **** **** 4289</div>
-                            <div class="card-bottom">
-                                <span>Alex Johnson</span>
-                                <span>12/28</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="quick-transfer">
-                        <h2>Quick Transfer</h2>
-                        <input type="text" placeholder="Card number or email" class="input-field">
-                        <input type="number" placeholder="Amount" class="input-field">
-                        <button class="btn-primary">Send Money</button>
-                    </div>
-                </section>
-            </div>
-        </main>
+    <!-- Screen 1: Splash -->
+    <div id="splash-screen" class="screen active">
+      <div class="logo-circle">₹</div>
+      <h1>FinFlow</h1>
+      <p>Track, Save, Grow.</p>
     </div>
+
+    <!-- Screen 2: Onboarding 1 -->
+    <div id="ob-1" class="screen">
+      <div class="onboarding-image">
+        <img src="assets/onboarding_track_1775393930341.png" alt="Track Spending">
+      </div>
+      <div class="onboarding-content">
+        <div class="dots">
+          <div class="dot active"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+        <h2>Track Your Spending</h2>
+        <p>Easily monitor where your money goes every day with intuitive tracking tools.</p>
+        <button class="btn nav-trigger" data-target="ob-2">Next</button>
+      </div>
+    </div>
+
+    <!-- Screen 3: Onboarding 2 -->
+    <div id="ob-2" class="screen">
+      <div class="onboarding-image">
+        <img src="assets/onboarding_understand_1775393950267.png" alt="Understand Spending">
+      </div>
+      <div class="onboarding-content">
+        <div class="dots">
+          <div class="dot"></div>
+          <div class="dot active"></div>
+          <div class="dot"></div>
+        </div>
+        <h2>Understand Your Spending</h2>
+        <p>Get insights and track your expenses with smart analytics and categorization.</p>
+        <button class="btn nav-trigger" data-target="ob-3">Next</button>
+      </div>
+    </div>
+
+    <!-- Screen 4: Onboarding 3 -->
+    <div id="ob-3" class="screen">
+      <div class="onboarding-image">
+        <img src="assets/onboarding_save_1775393973671.png" alt="Save More Money">
+      </div>
+      <div class="onboarding-content">
+        <div class="dots">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot active"></div>
+        </div>
+        <h2>Save More Money</h2>
+        <p>Set budgets and achieve your financial goals easily with intelligent saving tips.</p>
+        <button class="btn nav-trigger" data-target="login">Get Started</button>
+      </div>
+    </div>
+
+    <!-- Screen 5: Login -->
+    <div id="login" class="screen">
+      <div class="header">
+        <button class="back-btn nav-trigger" data-target="ob-3"><i class='bx bx-chevron-left'></i></button>
+      </div>
+      <div class="auth-content">
+        <div class="auth-header">
+          <h2>Welcome Back</h2>
+          <p>Login to manage your finances</p>
+        </div>
+        
+        <div class="form-group input-group">
+          <label>Email</label>
+          <div class="input-wrapper">
+            <i class='bx bx-envelope'></i>
+            <input type="email" placeholder="Enter your email">
+          </div>
+        </div>
+
+        <div class="form-group input-group">
+          <label>Password</label>
+          <div class="input-wrapper">
+            <i class='bx bx-lock-alt'></i>
+            <input type="password" placeholder="Enter your password">
+            <i class='bx bx-show toggle-password'></i>
+          </div>
+        </div>
+
+        <a href="#" class="forgot-password-link nav-trigger" data-target="forgot-password">Forgot Password?</a>
+
+        <button class="btn nav-trigger" data-target="dashboard">Login</button>
+
+        <div class="divider">Or continue with</div>
+
+        <div class="social-login">
+          <button class="social-btn"><i class='bx bxl-google' style='color:#ea4335;'></i></button>
+          <button class="social-btn"><i class='bx bxl-apple' style='color:#000;'></i></button>
+        </div>
+
+        <p class="bottom-link">Don't have an account? <a href="#" class="nav-trigger" data-target="register">Sign Up</a></p>
+      </div>
+    </div>
+
+    <!-- Screen 6: Register -->
+    <div id="register" class="screen">
+      <div class="header">
+        <button class="back-btn nav-trigger" data-target="login"><i class='bx bx-chevron-left'></i></button>
+      </div>
+      <div class="auth-content">
+        <div class="auth-header">
+          <h2>Create Account</h2>
+          <p>Start managing your finances today</p>
+        </div>
+        
+        <div class="form-group input-group">
+          <label>Email</label>
+          <div class="input-wrapper">
+            <i class='bx bx-envelope'></i>
+            <input type="email" placeholder="Enter your email">
+          </div>
+        </div>
+
+        <div class="form-group input-group">
+          <label>Password</label>
+          <div class="input-wrapper">
+            <i class='bx bx-lock-alt'></i>
+            <input type="password" placeholder="Enter your password">
+            <i class='bx bx-show toggle-password'></i>
+          </div>
+        </div>
+
+        <div class="form-group input-group">
+          <label>Confirm Password</label>
+          <div class="input-wrapper">
+            <i class='bx bx-lock-alt'></i>
+            <input type="password" placeholder="Enter your password">
+            <i class='bx bx-show toggle-password'></i>
+          </div>
+        </div>
+
+        <button class="btn nav-trigger" style="margin-top:20px;" data-target="dashboard">Create Account</button>
+
+        <div class="divider">Or continue with</div>
+
+        <div class="social-login">
+          <button class="social-btn"><i class='bx bxl-google' style='color:#ea4335;'></i></button>
+          <button class="social-btn"><i class='bx bxl-apple' style='color:#000;'></i></button>
+        </div>
+
+        <p class="bottom-link">Already have an account? <a href="#" class="nav-trigger" data-target="login">Login</a></p>
+      </div>
+    </div>
+
+    <!-- Screen 7: Forgot Password -->
+    <div id="forgot-password" class="screen">
+      <div class="header">
+        <button class="back-btn nav-trigger" data-target="login"><i class='bx bx-chevron-left'></i></button>
+      </div>
+      <div class="auth-content">
+        <div class="auth-header">
+          <h2>Forgot Password</h2>
+          <p>Enter your email to reset password</p>
+        </div>
+        
+        <div class="form-group input-group">
+          <label>Email</label>
+          <div class="input-wrapper">
+            <i class='bx bx-envelope'></i>
+            <input type="email" placeholder="Enter your email">
+          </div>
+        </div>
+
+        <button class="btn nav-trigger" style="margin-top:20px;" data-target="login">Send Reset Link</button>
+      </div>
+    </div>
+
+    <!-- Screen 8: Dashboard -->
+    <div id="dashboard" class="screen">
+      <div class="dashboard-header">
+        <div class="user-info">
+          <p>Hello 👋</p>
+          <h2>YOUR TOTAL BALANCE</h2>
+        </div>
+        <div class="profile-pic"><i class='bx bx-user'></i></div>
+      </div>
+
+      <div class="balance-card">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <div>
+            <div class="balance-label">AVAILABLE FUNDS</div>
+            <div class="balance-amount">₹25,400</div>
+          </div>
+          <div style="font-size:12px; background:rgba(255,255,255,0.2); padding:4px 8px; border-radius:12px;">Apr 2026</div>
+        </div>
+
+        <div class="balance-stats">
+          <div class="stat">
+            <span class="stat-label">INCOME</span>
+            <span class="stat-val">₹40,800</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">EXPENSE</span>
+            <span class="stat-val">₹14,000</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">SAVING</span>
+            <span class="stat-val">₹26,800</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-padding" style="padding-bottom: 80px;">
+        <div class="section-header">
+          <h3>Spending Overview</h3>
+          <button class="filter-btn">Weekly <i class='bx bx-chevron-down'></i></button>
+        </div>
+
+        <div class="chart-container">
+          <div class="chart-bars">
+            <div class="bar-col">
+              <div class="bar-bg"><div class="bar-fill" style="height: 30%;"></div></div>
+              <span class="bar-label">MON</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar-bg"><div class="bar-fill" style="height: 50%;"></div></div>
+              <span class="bar-label">TUE</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar-bg"><div class="bar-fill" style="height: 80%;"></div></div>
+              <span class="bar-label">WED</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar-bg"><div class="bar-fill" style="height: 40%;"></div></div>
+              <span class="bar-label">THU</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar-bg"><div class="bar-fill" style="height: 60%;"></div></div>
+              <span class="bar-label">FRI</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar-bg"><div class="bar-fill" style="height: 20%;"></div></div>
+              <span class="bar-label">SAT</span>
+            </div>
+            <div class="bar-col">
+              <div class="bar-bg"><div class="bar-fill" style="height: 10%;"></div></div>
+              <span class="bar-label">SUN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-nav">
+        <div class="nav-item active nav-trigger" data-target="dashboard"><i class='bx bx-home-alt'></i></div>
+        <div class="nav-item nav-trigger" data-target="dashboard"><i class='bx bx-line-chart'></i></div>
+        <div class="nav-item nav-trigger" style="background:var(--primary-color); color:white; width:48px; height:48px; border-radius:50%; display:flex; justify-content:center; align-items:center; transform:translateY(-20px); box-shadow: 0 4px 10px rgba(108, 72, 242, 0.4);" data-target="add-expense"><i class='bx bx-plus'></i></div>
+        <div class="nav-item nav-trigger" data-target="analytics"><i class='bx bx-bar-chart-alt-2'></i></div>
+        <div class="nav-item nav-trigger" data-target="dashboard"><i class='bx bx-user'></i></div>
+      </div>
+    </div>
+
+    <!-- Screen 9: Add Expense -->
+    <div id="add-expense" class="screen">
+      <div class="header">
+        <button class="back-btn nav-trigger" data-target="dashboard"><i class='bx bx-chevron-left'></i></button>
+        <span class="header-title">ADD EXPENSE</span>
+      </div>
+
+      <div class="section-padding">
+        <div class="amount-wrapper">
+          <p style="font-size:14px; color:var(--text-light);">Amount</p>
+          <div class="amount-input-group">
+            <span class="currency-symbol">₹</span>
+            <input type="number" class="amount-input" placeholder="0.00" value="0.00">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Category</label>
+          <div class="categories">
+            <div class="category-pill active"><i class='bx bx-restaurant' style="color:#ff9f43"></i> Food</div>
+            <div class="category-pill"><i class='bx bx-shopping-bag' style="color:#ff4757"></i> Shopping</div>
+            <div class="category-pill"><i class='bx bx-car' style="color:#eccc68"></i> Travel</div>
+            <div class="category-pill"><i class='bx bx-home' style="color:#2ed573"></i> Housing</div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Date</label>
+          <div class="minimal-input">
+            <span>Today</span>
+            <i class='bx bx-calendar'></i>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Notes</label>
+          <textarea class="minimal-input" placeholder="Add a note..."></textarea>
+        </div>
+      </div>
+
+      <div class="fixed-bottom-btn">
+        <button class="btn nav-trigger" data-target="dashboard">Add Expense</button>
+      </div>
+    </div>
+
+    <!-- Screen 10: Analytics -->
+    <div id="analytics" class="screen">
+      <div class="header" style="justify-content:center;">
+        <span class="header-title" style="transform:none; text-align:center;">
+          ANALYTICS<br>
+          <span style="font-size:12px; font-weight:400; color:var(--text-light);">Track your spending</span>
+        </span>
+      </div>
+
+      <div class="analytics-card">
+        Coming Soon
+      </div>
+
+      <div class="bottom-nav">
+        <div class="nav-item nav-trigger" data-target="dashboard"><i class='bx bx-home-alt'></i></div>
+        <div class="nav-item nav-trigger" data-target="dashboard"><i class='bx bx-line-chart'></i></div>
+        <div class="nav-item nav-trigger" style="background:var(--primary-color); color:white; width:48px; height:48px; border-radius:50%; display:flex; justify-content:center; align-items:center; transform:translateY(-20px); box-shadow: 0 4px 10px rgba(108, 72, 242, 0.4);" data-target="add-expense"><i class='bx bx-plus'></i></div>
+        <div class="nav-item active nav-trigger" data-target="analytics"><i class='bx bx-bar-chart-alt-2'></i></div>
+        <div class="nav-item nav-trigger" data-target="dashboard"><i class='bx bx-user'></i></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>
