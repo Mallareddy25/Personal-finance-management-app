@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Management Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>FinDash</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">Dashboard</a>
+                <a href="#" class="nav-item">Transactions</a>
+                <a href="#" class="nav-item">Invoices</a>
+                <a href="#" class="nav-item">My Wallets</a>
+                <a href="#" class="nav-item">Settings</a>
+            </nav>
+            <div class="upgrade-card">
+                <p>Ensure your money is safe!</p>
+                <button class="btn-upgrade">Upgrade Now</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="greeting">
+                    <h1>Welcome back, Alex! 👋</h1>
+                    <p>Here's your financial overview for today.</p>
+                </div>
+                <div class="user-actions">
+                    <input type="text" placeholder="Search..." class="search-bar">
+                    <button class="btn-icon">🔔</button>
+                    <div class="profile-pic">A</div>
+                </div>
+            </header>
+
+            <!-- Overview Cards -->
+            <section class="overview-cards">
+                <div class="card">
+                    <div class="card-title">Total Balance</div>
+                    <div class="card-value">$45,231.89</div>
+                    <div class="card-change positive">+20.1% from last month</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">Total Income</div>
+                    <div class="card-value">$12,056.00</div>
+                    <div class="card-change positive">+4.2% from last month</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">Total Expenses</div>
+                    <div class="card-value">$3,425.50</div>
+                    <div class="card-change negative">-1.5% from last month</div>
+                </div>
+                <div class="card">
+                    <div class="card-title">Total Savings</div>
+                    <div class="card-value">$8,630.50</div>
+                    <div class="card-change positive">+12.5% from last month</div>
+                </div>
+            </section>
+
+            <div class="content-grid">
+                <!-- Recent Transactions -->
+                <section class="transactions-section">
+                    <div class="section-header">
+                        <h2>Recent Transactions</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="transaction-list">
+                        <div class="transaction-item">
+                            <div class="tx-info">
+                                <div class="tx-icon">🛒</div>
+                                <div>
+                                    <div class="tx-name">Grocery Store</div>
+                                    <div class="tx-date">Today, 2:45 PM</div>
+                                </div>
+                            </div>
+                            <div class="tx-amount negative">-$85.00</div>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="tx-info">
+                                <div class="tx-icon">💻</div>
+                                <div>
+                                    <div class="tx-name">Freelance Setup</div>
+                                    <div class="tx-date">Yesterday, 10:20 AM</div>
+                                </div>
+                            </div>
+                            <div class="tx-amount positive">+$1,500.00</div>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="tx-info">
+                                <div class="tx-icon">☕</div>
+                                <div>
+                                    <div class="tx-name">Coffee Shop</div>
+                                    <div class="tx-date">Mar 22, 9:15 AM</div>
+                                </div>
+                            </div>
+                            <div class="tx-amount negative">-$4.50</div>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="tx-info">
+                                <div class="tx-icon">🏠</div>
+                                <div>
+                                    <div class="tx-name">Rent Payment</div>
+                                    <div class="tx-date">Mar 20, 1:00 PM</div>
+                                </div>
+                            </div>
+                            <div class="tx-amount negative">-$1,200.00</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Quick Transfer / Cards Container -->
+                <section class="side-panel">
+                    <div class="my-cards-section">
+                        <h2>My Cards</h2>
+                        <div class="credit-card">
+                            <div class="card-top">
+                                <span>Visa</span>
+                                <span>$45,231</span>
+                            </div>
+                            <div class="card-number">**** **** **** 4289</div>
+                            <div class="card-bottom">
+                                <span>Alex Johnson</span>
+                                <span>12/28</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quick-transfer">
+                        <h2>Quick Transfer</h2>
+                        <input type="text" placeholder="Card number or email" class="input-field">
+                        <input type="number" placeholder="Amount" class="input-field">
+                        <button class="btn-primary">Send Money</button>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
